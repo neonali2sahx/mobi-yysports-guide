@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>易游体育 · 资料索引与使用说明</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+      background: linear-gradient(145deg, #fdf3e5 0%, #f9e2ce 70%, #f1d4b5 100%);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 2rem 1rem;
+      color: #2e241b;
+    }
+
+    .page-wrapper {
+      max-width: 860px;
+      width: 100%;
+      background: #fffcf8;
+      border-radius: 44px 44px 28px 28px;
+      box-shadow: 0 18px 30px -12px rgba(110, 70, 40, 0.25);
+      overflow: hidden;
+      transition: box-shadow 0.2s;
+    }
+
+    .hero-banner {
+      background: linear-gradient(105deg, #eac9ae 0%, #dbb496 100%);
+      padding: 2.6rem 2rem 2rem 2rem;
+      text-align: center;
+      position: relative;
+    }
+
+    .hero-banner h1 {
+      font-size: 2.8rem;
+      font-weight: 500;
+      letter-spacing: 2px;
+      color: #3f2b1a;
+      text-shadow: 0 1px 2px rgba(255, 235, 210, 0.4);
+      margin-bottom: 0.25rem;
+    }
+
+    .hero-banner .sub {
+      font-size: 1rem;
+      color: #5a3f2b;
+      background: rgba(255, 240, 220, 0.5);
+      display: inline-block;
+      padding: 0.2rem 1.2rem;
+      border-radius: 60px;
+      backdrop-filter: blur(2px);
+      margin-top: 0.5rem;
+    }
+
+    .intro-tagline {
+      background: #f5ede4;
+      padding: 1.4rem 2rem;
+      border-bottom: 1px solid #eadacb;
+      font-size: 1rem;
+      line-height: 1.6;
+      color: #3b2c1f;
+    }
+
+    .content-cards {
+      padding: 2rem 2rem 1.2rem 2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.8rem;
+    }
+
+    .card-item {
+      background: white;
+      border-radius: 28px;
+      padding: 1.8rem 2rem;
+      box-shadow: 0 6px 14px rgba(130, 85, 50, 0.08);
+      border: 1px solid #f0e2d4;
+      transition: transform 0.1s ease;
+    }
+
+    .card-item h2 {
+      font-size: 1.5rem;
+      font-weight: 450;
+      color: #4c3523;
+      margin-bottom: 0.6rem;
+      border-left: 6px solid #c9a17b;
+      padding-left: 1rem;
+    }
+
+    .card-item p {
+      line-height: 1.65;
+      margin-bottom: 0.9rem;
+      color: #2d2219;
+    }
+
+    .card-item p:last-child {
+      margin-bottom: 0;
+    }
+
+    .feature-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem 1.2rem;
+      margin: 1rem 0 0.2rem;
+    }
+
+    .feature-row span {
+      background: #f0e2d4;
+      padding: 0.2rem 1rem;
+      border-radius: 50px;
+      font-size: 0.9rem;
+      color: #4a3322;
+    }
+
+    .faq-mini {
+      background: #f7efe7;
+      border-radius: 26px;
+      padding: 1.4rem 2rem;
+      margin: 0.2rem 2rem 1.8rem 2rem;
+      border: 1px solid #e6d3c1;
+    }
+
+    .faq-mini h3 {
+      font-size: 1.2rem;
+      font-weight: 500;
+      margin-bottom: 0.8rem;
+      color: #422f1e;
+    }
+
+    .faq-mini details {
+      margin-bottom: 0.5rem;
+      padding: 0.3rem 0;
+      border-bottom: 1px dashed #dac6b4;
+    }
+
+    .faq-mini details:last-of-type {
+      border-bottom: none;
+    }
+
+    .faq-mini summary {
+      cursor: pointer;
+      font-weight: 450;
+      color: #3a2a1b;
+      padding: 0.2rem 0;
+    }
+
+    .faq-mini summary::-webkit-details-marker {
+      color: #b58e6f;
+    }
+
+    .faq-mini .answer {
+      margin-top: 0.4rem;
+      padding-left: 0.8rem;
+      color: #3d3126;
+      font-size: 0.95rem;
+    }
+
+    .footer-access {
+      background: #dccbbb;
+      padding: 1.5rem 2rem 2rem 2rem;
+      text-align: center;
+      border-top: 2px solid #c7ae94;
+    }
+
+    .footer-access p {
+      font-size: 1.05rem;
+      color: #2f2217;
+      max-width: 600px;
+      margin: 0 auto 0.5rem;
+      line-height: 1.7;
+    }
+
+    .footer-access a {
+      display: inline-block;
+      background: #ffffffd6;
+      border: 2px solid #ab8a6e;
+      color: #3e2b1b;
+      padding: 0.5rem 2.2rem;
+      border-radius: 60px;
+      font-weight: 500;
+      font-size: 1.2rem;
+      text-decoration: none;
+      backdrop-filter: blur(2px);
+      box-shadow: 0 4px 10px rgba(100, 65, 35, 0.12);
+      transition: all 0.15s;
+      margin-top: 0.6rem;
+    }
+
+    .footer-access a:hover {
+      background: #f5ede4;
+      border-color: #8d6f55;
+      box-shadow: 0 6px 14px rgba(110, 70, 35, 0.18);
+      transform: scale(1.01);
+    }
+
+    .small-note {
+      margin-top: 1.2rem;
+      font-size: 0.85rem;
+      color: #5b4a3a;
+      opacity: 0.8;
+    }
+
+    @media (max-width: 560px) {
+      body {
+        padding: 1rem 0.6rem;
+      }
+      .hero-banner h1 {
+        font-size: 2rem;
+      }
+      .card-item {
+        padding: 1.4rem 1.2rem;
+      }
+      .content-cards, .faq-mini {
+        padding-left: 1rem;
+        padding-right: 1rem;
+      }
+      .faq-mini {
+        margin-left: 1rem;
+        margin-right: 1rem;
+      }
+      .footer-access a {
+        font-size: 1rem;
+        padding: 0.4rem 1.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+<div class="page-wrapper">
+  <!-- 首页横幅 -->
+  <div class="hero-banner">
+    <h1>易游体育</h1>
+    <div class="sub">信息索引 · 使用参考 · 资料整理</div>
+  </div>
+
+  <!-- 背景说明 -->
+  <div class="intro-tagline">
+    这份专题页面对 <strong>易游体育</strong> 所涉及的主要功能模块、内容结构以及常见使用路径做了归纳与说明。以下内容基于公开资料整理，旨在帮助新用户快速了解平台的基本构成与信息组织方式，所有描述均以实际页面为准。
+  </div>
+
+  <!-- 三段自然介绍 + 特点标签 -->
+  <div class="content-cards">
+    <div class="card-item">
+      <h2>📋 板块与栏目梳理</h2>
+      <p>从页面结构来看，<strong>易游体育</strong> 主要围绕体育资讯、赛事数据、用户中心三个基础模块展开。资讯板块涵盖赛事前瞻、比分简报及深度专题，更新频率较高；数据部分聚合了主流联赛的历史记录与实时统计，方便横向对比。此外，个人中心整合了偏好设置与收藏功能，形成闭环体验。</p>
+      <div class="feature-row">
+        <span>赛事前瞻</span>
+        <span>历史数据</span>
+        <span>个人收藏</span>
+        <span>专题栏目</span>
+      </div>
+    </div>
+
+    <div class="card-item">
+      <h2>🧩 使用场景与索引方式</h2>
+      <p>根据访问路径的差异，使用者可以按联赛、时间或热门标签筛选内容。首页顶部导航提供快捷入口，同时侧边栏按运动类别（足球、篮球、网球等）做了次级分类。对于需要长期跟踪特定赛事的用户，可利用关注功能订阅更新，相关信息会聚合在动态面板中。这套索引逻辑降低了信息过载，让查找更直接。</p>
+      <p>移动端的布局做了响应式调整，菜单收缩为汉堡图标，但核心筛选条件仍然保持在首屏可见区域，兼顾效率与整洁。</p>
+    </div>
+
+    <div class="card-item">
+      <h2>📌 资料整理与 FAQ 摘要</h2>
+      <p>在内容运营方面，<strong>易游体育</strong> 设有专题合辑，例如赛季盘点、转会汇总、新秀观察等，这些专题通常放置在首页中段的轮播或卡片区。另外，平台针对常见疑问（账号绑定、消息通知、数据更新延迟等）制作了简短 FAQ，集中放置于帮助页。以下摘录几个代表性问答：</p>
+      <!-- FAQ 摘要嵌入卡片 (更自然) -->
+      <div style="margin-top: 0.6rem; background: #f9f2ea; padding: 0.6rem 1rem; border-radius: 18px;">
+        <p style="font-size: 0.95rem; margin-bottom: 0.3rem;"><strong>Q：数据更新频率是怎样的？</strong><br>主要联赛实时比分延迟约 30–60 秒，赛果与统计在赛后 10 分钟内归档。</p>
+        <p style="font-size: 0.95rem; margin-bottom: 0;"><strong>Q：如何找回收藏的内容？</strong><br>登录后进入“我的”页面，在“收藏夹”内可按分类（赛事、文章、球队）查看。</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 单独的 FAQ 区块，更丰富 -->
+  <div class="faq-mini">
+    <h3>🔍 常见说明 (FAQ 节选)</h3>
+    <details>
+      <summary>移动端页面显示异常怎么办？</summary>
+      <div class="answer">建议将浏览器更新至最新版本，或尝试横竖屏切换刷新。大部分布局问题可通过清除缓存解决。</div>
+    </details>
+    <details>
+      <summary>能否自定义首页推荐内容？</summary>
+      <div class="answer">目前支持在个人偏好中勾选感兴趣的运动类别，系统会根据标签调整推荐顺序。该功能需要登录后使用。</div>
+    </details>
+    <details>
+      <summary>专题文章是否可以下载或打印？</summary>
+      <div class="answer">大部分专题页面提供打印样式，使用浏览器打印功能（Ctrl+P）即可获得整洁的排版。部分多媒体内容仅限在线观看。</div>
+    </details>
+  </div>
+
+  <!-- 页尾访问提示 -->
+  <div class="footer-access">
+    <p>以上内容是对平台结构与信息路径的客观整理，更完整的实时内容与交互功能，请直接访问官方站点。<br>您可以通过下方链接进入 <a href="https://mobi-yysports.com">易游体育</a> 浏览最新页面。</p>
+    <div class="small-note">—— 本页仅为资料汇编，不构成任何形式的引导或承诺 ——</div>
+  </div>
+</div>
+</body>
+</html>
