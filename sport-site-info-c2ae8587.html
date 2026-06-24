@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5, user-scalable=yes">
+    <title>信息索引 · 爱游戏资料整理页</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            background: #f5f9fe;
+            line-height: 1.7;
+            color: #1e2f3a;
+            padding: 1.2rem 1rem 3rem;
+        }
+
+        .page {
+            max-width: 760px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 28px;
+            padding: 2rem 1.8rem;
+            box-shadow: 0 8px 28px rgba(0, 60, 75, 0.07);
+            backdrop-filter: blur(2px);
+        }
+
+        h1 {
+            font-size: 2rem;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            color: #12454f;
+            border-left: 5px solid #209d9b;
+            padding-left: 1rem;
+            margin-bottom: 0.6rem;
+            line-height: 1.2;
+        }
+
+        .lead {
+            font-size: 1.1rem;
+            color: #2d5f6b;
+            background: #e0f0f2;
+            padding: 0.9rem 1.2rem;
+            border-radius: 20px;
+            margin: 1rem 0 2rem 0;
+            border: 1px solid #bef0ee;
+            box-shadow: 0 2px 6px rgba(32, 157, 155, 0.08);
+        }
+
+        .grid-cards {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+            margin: 2.2rem 0;
+        }
+
+        .card {
+            background: #ffffff;
+            border: 1px solid #daeef0;
+            border-radius: 24px;
+            padding: 1.4rem 1.6rem;
+            transition: box-shadow 0.2s;
+            box-shadow: 0 2px 12px rgba(28, 110, 110, 0.04);
+        }
+
+        .card:hover {
+            box-shadow: 0 6px 18px rgba(32, 157, 155, 0.12);
+            border-color: #9bd7d6;
+        }
+
+        .card h3 {
+            font-size: 1.2rem;
+            font-weight: 500;
+            color: #11545f;
+            display: inline-block;
+            border-bottom: 2px solid #3bbbb8;
+            padding-bottom: 0.2rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .card p {
+            font-size: 0.98rem;
+            color: #2a4b55;
+        }
+
+        .highlight-box {
+            background: #d8f2f0;
+            padding: 1.2rem 1.6rem;
+            border-radius: 24px;
+            margin: 2.2rem 0 1.8rem;
+            border-left: 5px solid #1f8f8d;
+        }
+
+        .highlight-box p {
+            font-size: 1rem;
+        }
+
+        .faq-item {
+            margin-top: 2rem;
+            padding: 1rem 0 0.4rem;
+            border-top: 1px dashed #b9dddc;
+        }
+
+        .faq-item summary {
+            font-weight: 500;
+            color: #164f5a;
+            cursor: pointer;
+            padding: 0.2rem 0;
+            font-size: 1.05rem;
+        }
+
+        .faq-item p {
+            margin-top: 0.5rem;
+            padding-left: 0.5rem;
+            color: #2b4f59;
+        }
+
+        .site-link-sentence {
+            background: #edf8f7;
+            padding: 1rem 1.3rem;
+            border-radius: 40px;
+            margin: 2.4rem 0 0.8rem;
+            font-size: 1rem;
+            text-align: center;
+            border: 1px solid #b2e3e1;
+        }
+
+        .site-link-sentence a {
+            color: #10736f;
+            font-weight: 500;
+            text-decoration: none;
+            border-bottom: 2px solid #3bbbb8;
+            padding-bottom: 1px;
+            transition: color 0.2s;
+        }
+
+        .site-link-sentence a:hover {
+            color: #0b5551;
+            border-bottom-color: #0f7d79;
+        }
+
+        .footnote {
+            margin-top: 2.8rem;
+            font-size: 0.9rem;
+            color: #5c7e86;
+            border-top: 1px solid #d6e9ea;
+            padding-top: 1.2rem;
+            text-align: right;
+        }
+
+        @media (min-width: 500px) {
+            .grid-cards {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 420px) {
+            .page {
+                padding: 1.5rem 1rem;
+            }
+            h1 {
+                font-size: 1.6rem;
+                padding-left: 0.8rem;
+            }
+            .lead {
+                font-size: 0.98rem;
+                padding: 0.8rem 1rem;
+            }
+            .card {
+                padding: 1rem 1.2rem;
+            }
+            .highlight-box {
+                padding: 1rem 1.1rem;
+            }
+        }
+
+        /* 点缀细节 —— 网格背景意向 */
+        .page {
+            background-image: radial-gradient(circle at 10% 20%, rgba(32, 157, 155, 0.03) 1px, transparent 1px);
+            background-size: 28px 28px;
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <h1>📋 信息档案 · 爱游戏</h1>
+        <p class="lead">一份从资料整理与索引角度出发的说明页。不追逐热点，只梳理脉络：关于平台定位、内容特点、适用场景以及常见疑问摘要。</p>
+
+        <div class="grid-cards">
+            <div class="card">
+                <h3>📌 资料定位</h3>
+                <p>平台主要围绕体育类资讯与互动内容进行组织，涉及赛事数据、活动预告、项目介绍等模块。内容结构偏向信息聚合，方便使用者快速查阅垂直领域动态。</p>
+            </div>
+            <div class="card">
+                <h3>🧩 索引特点</h3>
+                <p>分类清晰，板块间跳转路径较短。首页通常作为导航中枢，指向更细分的赛事档案或玩法说明，适合有明确查找目的的用户。</p>
+            </div>
+            <div class="card">
+                <h3>📁 适用场景</h3>
+                <p>日常浏览体育相关资讯、对比不同项目资料、了解活动时间线，或者作为兴趣入门的信息起点。不适合当作实时比分或直播聚合页。</p>
+            </div>
+            <div class="card">
+                <h3>🔎 内容边界</h3>
+                <p>以整理和展示现有信息为主，不生成原创预测或分析。用户需结合官方渠道核验关键数据，本索引仅提供结构化的参考路径。</p>
+            </div>
+        </div>
+
+        <div class="highlight-box">
+            <p>🧷 从资料索引的角度看，一个清晰的信息起点能节省大量筛选时间。如果你恰好对体育类内容感兴趣，不妨将 <a href="https://sport-site-igame.com">爱游戏</a> 加入你的书签夹，作为日常浏览的其中一个参考节点。</p>
+        </div>
+
+        <h2 style="font-size: 1.3rem; color: #11545f; margin-top: 2rem;">📎 关于资料整理的几点说明</h2>
+        <p style="margin: 0.8rem 0;">本页所描述的内容均基于公开可感知的页面结构。信息索引的核心在于减少重复查找：平台将若干体育项目、活动预告、规则摘要等聚合在同一域名下，用户无需在多个站点之间来回跳转。这种组织方式对初期探索某一领域的人比较友好，你可以先通过分类目录建立大致认知，再决定是否深入阅读具体条目。</p>
+        <p style="margin: 1rem 0 0.2rem;">当然，任何一个索引页都无法涵盖所有细节。例如部分赛事的时间表可能存在延迟，或者某些项目介绍页的更新频率不一致。建议在依赖具体数据前，二次确认对应模块的标注日期。总的来说，作为信息索引的载体，它的骨架是清晰的，而血肉需要使用者根据自己的需求去填充。</p>
+
+        <div class="faq-item">
+            <details>
+                <summary>❓ 常见疑问摘要 —— FAQ 快速索引</summary>
+                <p><strong>Q：</strong> 这个网站主要适合什么类型的用户？<br>
+                <strong>A：</strong> 适合对体育类资讯有常规查阅需求，希望在一个地方看到多个项目分类的普通用户。不适合追求实时滚屏数据或深度技术分析的人群。</p>
+                <p style="margin-top: 0.8rem;"><strong>Q：</strong> 页面中的信息更新频率如何？<br>
+                <strong>A：</strong> 不同板块更新节奏不同，赛事预告类相对及时，而项目介绍类可能长期保持不变。建议以页面标注的时间戳为准。</p>
+                <p style="margin-top: 0.8rem;"><strong>Q：</strong> 我怎样快速找到某个特定运动项目？<br>
+                <strong>A：</strong> 可以直接利用首页的导航分类或搜索功能（如果可用）。如果找不到，也可以尝试通过站内相关推荐模块间接定位。</p>
+            </details>
+        </div>
+
+        <div class="site-link-sentence">
+            <span>📬 如果你正在整理自己的体育信息源，可以试试把 </span>
+            <a href="https://sport-site-igame.com">爱游戏</a>
+            <span> 放进你的查阅列表，作为一个固定的索引起点。</span>
+        </div>
+
+        <div class="footnote">
+            <span>信息索引 · 整理日期 2025 · 基于公开页面结构描述</span>
+        </div>
+    </div>
+</body>
+</html>
